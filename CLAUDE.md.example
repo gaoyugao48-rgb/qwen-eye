@@ -1,0 +1,25 @@
+<!--
+  CLAUDE.md — 将此文件放到你的项目根目录，Claude Code 就能自动调用 qwen-eye 看图
+  支持的 AI 编程工具: Claude Code / Cursor / Continue.dev / Cline 等
+-->
+
+# CLAUDE.md
+
+## 千问眼睛 — 图片/视频理解工具
+
+当用户需要看图、看视频、分析画面内容时，使用以下命令调用千问视觉模型：
+
+```
+qwen-eye "<文件路径>" "<可选：你的问题>"
+```
+
+示例：
+- `qwen-eye "D:/图片/photo.jpg"` — 让千问描述图片
+- `qwen-eye "D:/视频/video.mp4" "视频里发生了什么？"` — 让千问分析视频
+
+脚本位置：项目安装后全局可用 `qwen-eye` 命令。
+API 已配置：qwen-vl-max 模型，新用户 100 万 token 免费额度。
+
+**工作流程**：用户发图/视频路径 → 运行 qwen-eye 获取画面描述 → 基于描述进行推理回答。
+
+**获取 API Key**: https://dashscope.console.aliyun.com

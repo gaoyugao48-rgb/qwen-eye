@@ -1,0 +1,41 @@
+{
+  "name": "qwen-eye",
+  "version": "1.0.0",
+  "description": "给 LLM 装上眼睛 — 使用千问免费视觉 API 理解图片和视频。DeepSeek 做大脑，千问做眼睛。",
+  "type": "module",
+  "bin": {
+    "qwen-eye": "./qwen-eye.js"
+  },
+  "files": [
+    "qwen-eye.js",
+    "README.md",
+    "CLAUDE.md.example"
+  ],
+  "keywords": [
+    "qwen",
+    "vision",
+    "llm",
+    "deepseek",
+    "claude-code",
+    "multimodal",
+    "image-understanding",
+    "video-understanding",
+    "ai",
+    "cli",
+    "千问",
+    "视觉",
+    "大模型"
+  ],
+  "license": "MIT",
+  "author": "gaoyugao48-rgb",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gaoyugao48-rgb/qwen-eye.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node qwen-eye.js --help"
+  }
+}
